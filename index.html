@@ -3,41 +3,59 @@
 <html lang="es"><head><meta charset="utf-8"/><meta content="width=device-width,initial-scale=1" name="viewport"/><title>Tienda Griden | Scooters eléctricos en Bolivia</title><meta content="Descubre los scooters eléctricos Griden Eco, Urban M2, Urban Pro y T4 Max. Compara modelos y consulta precios y disponibilidad en Bolivia." name="description"/><link href="/favicon.png" rel="icon"/><link href="/tienda.css?v=20261009-1" rel="stylesheet"/><script defer="" src="/tienda.js?v=20261009-1"></script><script defer="" src="https://www.gstatic.com/firebasejs/10.12.2/firebase-app-compat.js"></script><script defer="" src="https://www.gstatic.com/firebasejs/10.12.2/firebase-auth-compat.js"></script><script defer="" src="/cuenta.js"></script><link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" rel="stylesheet"/><link href="/tienda-catalogo-v7.css" rel="stylesheet"/></head>
 <body>
 <style>
-#griden-security{box-sizing:border-box;width:min(520px,calc(100% - 32px));max-height:calc(100dvh - 32px);overflow:auto;border:0;border-top:6px solid #c6f522;border-radius:22px;padding:32px 28px;background:#fff;color:#102744;font:16px/1.55 system-ui,sans-serif;box-shadow:0 24px 80px #0005}
-#griden-security::backdrop{background:rgba(5,18,35,.78);backdrop-filter:blur(4px)}
-#griden-security h2{font-size:clamp(24px,6vw,30px);line-height:1.15;margin:12px 30px 16px 0;color:#102744}
-#griden-security p{margin:14px 0}
-#griden-security .security-label{font-size:12px;letter-spacing:.12em;font-weight:800;color:#745000}
-#griden-security .security-phone{display:block;margin:18px 0;padding:15px;border-radius:14px;background:#eff6db;text-align:center;color:#102744;text-decoration:none;font-size:clamp(28px,8vw,38px);font-weight:850;letter-spacing:.05em}
-#griden-security .security-close{position:absolute;top:14px;right:14px;width:44px;height:44px;border:0;background:#eef1f5;border-radius:50%;font:28px/1 system-ui;cursor:pointer;color:#102744}
-#griden-security .security-enter{display:block;width:100%;min-height:50px;margin-top:22px;padding:12px 18px;border:0;border-radius:12px;background:#c6f522;color:#102744;font:800 16px/1.4 system-ui;cursor:pointer}
-#griden-security button:focus-visible,#griden-security a:focus-visible{outline:3px solid #176cc1;outline-offset:4px}
-html.griden-security-open{overflow:hidden}
+#griden-promo{box-sizing:border-box;width:min(740px,calc(100% - 28px));max-height:calc(100dvh - 28px);overflow:auto;border:0;border-top:6px solid #c6f522;border-radius:22px;padding:0;background:#fff;color:#102744;font:16px/1.45 system-ui,sans-serif;box-shadow:0 24px 80px #0005}
+#griden-promo::backdrop{background:rgba(5,18,35,.76);backdrop-filter:blur(4px)}
+#griden-promo .promo-layout{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);align-items:center}
+#griden-promo .promo-media{background:#e8edf0;align-self:stretch;display:flex;align-items:center;justify-content:center;padding:14px}
+#griden-promo .promo-media img{display:block;width:100%;height:auto;max-height:390px;object-fit:contain;border-radius:12px}
+#griden-promo .promo-copy{padding:34px 26px 24px;min-width:0}
+#griden-promo .promo-label{display:block;color:#516700;font-size:12px;letter-spacing:.11em;font-weight:850;margin:0 34px 9px 0}
+#griden-promo h2{font-size:clamp(25px,4vw,34px);line-height:1.12;letter-spacing:-.03em;margin:0 20px 10px 0;color:#102744}
+#griden-promo p{margin:10px 0;color:#35506b}
+#griden-promo .promo-price{font-size:clamp(32px,5vw,44px);font-weight:900;line-height:1.15;letter-spacing:-.04em;color:#102744;margin:16px 0 4px}
+#griden-promo .promo-stock{font-size:13px;font-weight:700;margin:0 0 17px}
+#griden-promo .promo-close{position:absolute;top:12px;right:12px;width:40px;height:40px;border:0;background:#eef1f5;border-radius:50%;font:26px/1 system-ui;cursor:pointer;color:#102744;z-index:1}
+#griden-promo .promo-action{display:flex;align-items:center;justify-content:center;width:100%;min-height:48px;padding:11px 14px;box-sizing:border-box;border-radius:12px;background:#c6f522;color:#102744;text-align:center;text-decoration:none;font:800 15px/1.3 system-ui}
+#griden-promo .promo-dismiss{display:block;margin:12px auto 0;padding:8px 12px;border:0;background:transparent;color:#35506b;font:600 14px/1.3 system-ui;cursor:pointer}
+#griden-promo .promo-official{display:block;text-align:center;margin-top:10px;font-size:12px;color:#35506b}
+#griden-promo button:focus-visible,#griden-promo a:focus-visible{outline:3px solid #176cc1;outline-offset:3px}
+html.griden-promo-open{overflow:hidden}
+@media(max-width:580px){#griden-promo{width:calc(100% - 28px)}#griden-promo .promo-layout{grid-template-columns:1fr}#griden-promo .promo-media{padding:10px}#griden-promo .promo-media img{width:auto;max-width:100%;max-height:210px}#griden-promo .promo-copy{padding:20px 20px 16px}#griden-promo .promo-label{margin-right:0}#griden-promo h2{margin-right:0}#griden-promo .promo-price{margin-top:12px}#griden-promo .promo-stock{margin-bottom:12px}}
+@media(max-height:650px) and (max-width:580px){#griden-promo .promo-media img{max-height:150px}#griden-promo .promo-copy{padding-top:14px}}
 </style>
-<dialog id="griden-security" aria-labelledby="security-title" aria-describedby="security-description">
-<button class="security-close" type="button" aria-label="Cerrar aviso de seguridad">×</button>
-<span class="security-label">GRIDEN · AVISO DE SEGURIDAD</span>
-<h2 id="security-title">⚠️ ¡Cuidado con las estafas!</h2>
-<p id="security-description">Nuestro <strong>único número de contacto autorizado</strong> es:</p>
-<a class="security-phone" href="https://wa.me/59169969051" target="_blank" rel="noopener" aria-label="Contactar al WhatsApp oficial de GRIDEN: 69969051">69969051</a>
-<p>No tenemos otros números ni autorizamos a terceros a solicitar pagos en nombre de GRIDEN.</p>
-<p><strong>Antes de realizar cualquier pago o reserva, verifica directamente con nosotros por este número.</strong></p>
-<button class="security-enter" type="button" autofocus>Entendido, ingresar</button>
+<dialog id="griden-promo" aria-labelledby="promo-title" aria-describedby="promo-description">
+<button class="promo-close" type="button" aria-label="Cerrar promoción" autofocus>×</button>
+<div class="promo-layout">
+  <div class="promo-media"><img src="/power-ebike-liquidacion.webp" width="720" height="900" alt="Moto eléctrica POWER E-BIKE verde con detalles naranjas, GRIDEN"/></div>
+  <div class="promo-copy">
+    <span class="promo-label">GRIDEN · LIQUIDACIÓN DE FIN DE AÑO</span>
+    <h2 id="promo-title">¡La súper moto eléctrica POWER E-BIKE!</h2>
+    <p id="promo-description">Estrena tu movilidad eléctrica. Motor de 1.000 W, pantalla digital y recarga desde casa.</p>
+    <p class="promo-price">Bs 7.650</p>
+    <p class="promo-stock">Disponible · Stock limitado</p>
+    <a class="promo-action" href="https://wa.me/59169969051?text=Hola%20GRIDEN%2C%20me%20interesa%20la%20POWER%20E-BIKE%20en%20liquidaci%C3%B3n%20a%20Bs%207.650.%20%C2%BFTienen%20disponibilidad%3F" target="_blank" rel="noopener">Consultar por WhatsApp ↗</a>
+    <button class="promo-dismiss" type="button">Seguir explorando</button>
+    <small class="promo-official">WhatsApp oficial: 69969051</small>
+  </div>
+</div>
 </dialog>
 <script>
 (() => {
-  const notice = document.getElementById('griden-security');
+  const notice = document.getElementById('griden-promo');
+  if (!notice || typeof notice.showModal !== 'function') return;
+  const key = 'griden-power-ebike-liquidacion-2026';
+  try { if (sessionStorage.getItem(key)) return; } catch (_) {}
   const root = document.documentElement;
-  const previousFocus = document.activeElement;
   notice.addEventListener('close', () => {
-    root.classList.remove('griden-security-open');
-    if (previousFocus && previousFocus !== document.body) previousFocus.focus();
+    root.classList.remove('griden-promo-open');
+    try { sessionStorage.setItem(key, '1'); } catch (_) {}
   });
   notice.querySelectorAll('button').forEach(button => {
     button.addEventListener('click', () => notice.close());
   });
-  root.classList.add('griden-security-open');
+  notice.querySelector('.promo-action').addEventListener('click', () => notice.close());
   notice.showModal();
+  root.classList.add('griden-promo-open');
 })();
 </script>
 <a class="skip-link" href="#contenido">Ir al contenido</a>
