@@ -16,3 +16,15 @@
 #scooters{border-top:1px solid #e2e7ee}.product .sold-tag{background:#606b7b;color:white;font-weight:800;letter-spacing:1px}.product .sold-price{color:#626d7c;font-size:23px}.product[data-model] .product-actions .buy{background:#e8ebee!important;color:#263445!important}.product .product-actions .buy:hover{background:#d2d9df!important}
 @media(max-width:800px){.power-layout{grid-template-columns:1fr;gap:22px}.power-copy h1{font-size:clamp(42px,10vw,65px)}.power-stage{height:clamp(330px,108vw,580px)}.power-gallery{max-width:570px}.power-cta.button{width:100%}.power-price{margin:14px 0}.power-feature{padding:28px 0}.power-layout.wrap{width:calc(100% - 32px)}}
 @media(max-width:420px){.power-stage{height:410px}.power-thumbs button{flex-basis:52px;height:52px}.power-arrow{width:38px;height:38px;font-size:24px}.power-spec-grid strong{font-size:16px}.power-eyebrow{font-size:10px}}
+
+/* Fichas técnicas compactas de Xiaomi: comparables y legibles en móviles. */
+.xiaomi-card .xiaomi-specs{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));width:100%;gap:8px;margin:2px 0 12px;padding:0}
+.xiaomi-card .xiaomi-specs>div{min-width:0;padding:11px 9px 9px;background:#f3f6f8;border:1px solid #e4eaf0;border-radius:10px;display:flex;flex-direction:column;gap:3px}
+.xiaomi-card .xiaomi-specs dt{font-size:11px;line-height:1.28;color:#526477;font-weight:600;order:2}
+.xiaomi-card .xiaomi-specs dd{font-size:clamp(16px,1.5vw,21px);font-weight:800;color:#102746;letter-spacing:-.35px;line-height:1.2;margin:0;order:1}
+.xiaomi-card .xiaomi-specs small{font-size:10px;line-height:1.2;color:#526477;order:3}
+.xiaomi-card .xiaomi-spec-feature{border-left:3px solid #a4ce25;background:#f6f9ee;border-radius:0 9px 9px 0;color:#102746;padding:10px 9px;margin:0 0 16px;width:100%;display:flex;flex-direction:column;gap:5px;min-height:60px;box-sizing:border-box}
+.xiaomi-card .xiaomi-spec-feature strong{font-size:12px;line-height:1.35;font-weight:800}
+.xiaomi-card .xiaomi-spec-feature small{font-size:11px;line-height:1.4;color:#526477}
+.xiaomi-section .xiaomi-credit{line-height:1.5;font-size:12px}
+@media(max-width:540px){.xiaomi-card .xiaomi-specs>div{padding:11px 12px}.xiaomi-card .xiaomi-specs dd{font-size:20px}.xiaomi-card .xiaomi-specs dt{font-size:12px}}
