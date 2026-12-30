@@ -1,9 +1,9 @@
 (() => {
   'use strict';
-  const trigger=document.querySelector('.xiaomi6-gallery-trigger');
-  const dialog=document.querySelector('#xiaomi6-gallery');
-  if(!trigger||!dialog||typeof dialog.showModal!=='function')return;
-  const main=dialog.querySelector('#xiaomi6-main'),caption=dialog.querySelector('#xiaomi6-caption'),counter=dialog.querySelector('.xiaomi6-index'),thumbs=Array.from(dialog.querySelectorAll('[data-xiaomi6-src]'));
+  document.querySelectorAll('[data-xiaomi-gallery]').forEach(trigger=>{
+  const dialog=document.getElementById(trigger.dataset.xiaomiGallery);
+  if(!dialog||typeof dialog.showModal!=='function')return;
+  const main=dialog.querySelector('.xiaomi6-stage>img'),caption=dialog.querySelector('.xiaomi6-caption'),counter=dialog.querySelector('.xiaomi6-index'),thumbs=Array.from(dialog.querySelectorAll('[data-xiaomi6-src]'));
   const stage=dialog.querySelector('.xiaomi6-stage'),close=dialog.querySelector('.xiaomi6-close');
   if(!thumbs.length||!main||!caption||!counter||!close)return;
   let current=0,oldOverflow='',start=null;
@@ -37,4 +37,5 @@
     start=null;
   },{passive:true});
   dialog.querySelectorAll('img').forEach(img=>{img.draggable=false;img.addEventListener('dragstart',e=>e.preventDefault());});
+  });
 })();
