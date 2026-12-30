@@ -1,0 +1,24 @@
+/* Galería propia del Xiaomi Electric Scooter 6, sin alterar Lite ni Essential. */
+.xiaomi-card .xiaomi6-gallery-trigger{display:block;position:relative;width:100%;height:100%;overflow:hidden;background:#e8edf2}
+.xiaomi-card .xiaomi6-gallery-trigger img{display:block;width:100%;height:100%;object-fit:cover!important;mix-blend-mode:normal!important}
+.xiaomi6-photo-count{position:absolute;left:12px;bottom:12px;display:inline-flex;align-items:center;gap:8px;max-width:calc(100% - 24px);padding:10px 14px;background:#102746f5;color:white;border-radius:999px;font-size:13px;font-weight:800;line-height:1.15;box-shadow:0 4px 16px #10274640}
+.xiaomi6-gallery-trigger:hover .xiaomi6-photo-count{background:#c5f52b;color:#102746}
+.xiaomi6-gallery{box-sizing:border-box;width:min(900px,calc(100% - 28px));max-height:calc(100dvh - 28px);overflow:auto;border:0;border-radius:20px;padding:20px;background:#fff;color:#102746;box-shadow:0 20px 80px #0006;overscroll-behavior:contain}
+.xiaomi6-gallery::backdrop{background:#071426ce;backdrop-filter:blur(3px)}
+.xiaomi6-dialog-head{display:flex;justify-content:space-between;align-items:flex-start;gap:16px;margin-bottom:14px}
+.xiaomi6-dialog-head h2{font-size:clamp(20px,3vw,28px);letter-spacing:-.5px;line-height:1.15;margin:0 0 5px}
+.xiaomi6-dialog-head p{font-size:14px;color:#627086;margin:0}
+.xiaomi6-close,.xiaomi6-arrow{border:1px solid #dce4ed;display:grid;place-items:center;width:44px;height:44px;flex:0 0 44px;line-height:1;font-size:30px;font-weight:700;border-radius:50%;background:#fff;color:#102746;cursor:pointer}
+.xiaomi6-close{font-size:26px}.xiaomi6-close:hover,.xiaomi6-arrow:hover{background:#c5f52b}
+.xiaomi6-stage{position:relative;display:grid;place-items:center;isolation:isolate;overflow:hidden;border-radius:14px;background:#f0f3f7;height:clamp(230px,56vh,530px)}
+.xiaomi6-stage>img{display:block;width:100%;height:100%;max-height:100%;min-width:0;min-height:0;object-fit:contain;user-select:none}
+.xiaomi6-arrow{position:absolute;top:50%;transform:translateY(-50%);box-shadow:0 4px 14px #10274630}
+.xiaomi6-prev{left:10px}.xiaomi6-next{right:10px}
+.xiaomi6-index{position:absolute;bottom:12px;right:12px;padding:6px 12px;border-radius:50px;background:#102746;line-height:1.2;font-size:13px;font-weight:700;color:white}
+.xiaomi6-caption{font-size:14px;font-weight:700;line-height:1.35;margin:12px 0;color:#344860}
+.xiaomi6-thumbs{display:flex;gap:8px;overflow-x:auto;padding:3px 2px 9px;scrollbar-width:thin;scrollbar-color:#bfcbd9 transparent}
+.xiaomi6-thumbs button{flex:0 0 72px;width:72px;height:72px;box-sizing:border-box;border:2px solid transparent;padding:2px;background:#f0f3f7;border-radius:10px;overflow:hidden;cursor:pointer}
+.xiaomi6-thumbs button[aria-pressed=true]{border-color:#102746;background:#c5f52b}
+.xiaomi6-thumbs img{display:block;width:100%;height:100%;object-fit:cover;border-radius:6px}
+.xiaomi6-gallery button:focus-visible,.xiaomi6-gallery-trigger:focus-visible{outline:3px solid #2455e6;outline-offset:3px}
+@media(max-width:580px){.xiaomi6-gallery{width:calc(100% - 16px);padding:12px;border-radius:16px;max-height:calc(100dvh - 16px)}.xiaomi6-stage{height:min(52dvh,430px)}.xiaomi6-arrow{width:39px;height:39px}.xiaomi6-prev{left:6px}.xiaomi6-next{right:6px}.xiaomi6-thumbs button{flex-basis:60px;width:60px;height:60px}.xiaomi6-photo-count{left:9px;bottom:9px;padding:9px 11px}}
